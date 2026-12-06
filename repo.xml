@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<extensions>
+  <plugins>
+    <plugin name="FRNT" version="1.1.0" minTarget="9.0" maxTarget="*">
+      <title>FRNT Universal - Field Responsive Neural Transport</title>
+      <desc>Two-speaker acoustic crosstalk reduction with server-wide routing</desc>
+      <creator>FRNT Project</creator>
+      <url>https://raw.githubusercontent.com/MisterMartin01/FRNT/main/FRNT-1.1.0.zip</url>
+      <sha>8c5f06089035fec5e2460fd64556d66137b80f3b</sha>
+    </plugin>
+  </plugins>
+</extensions>
